@@ -1,0 +1,15 @@
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.tlog
+*.log
+*.idb
+*.ipch
+*.suo
+*.vcxproj.user
+.vs/
+.vscode/
+x64/
+Task2/*.txt
+!Task2/main.cpp
